@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 680 300" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="680" height="300" fill="#fff"/>
+<defs><marker id="m" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10z" fill="#444"/></marker></defs>
+<text x="340" y="30" font-size="15" font-weight="bold" text-anchor="middle">해수 속 금속의 상대적 순서 (갈바닉 서열, 개념도)</text>
+<line x1="60" y1="65" x2="620" y2="65" stroke="#444" stroke-width="2" marker-end="url(#m)"/>
+<line x1="620" y1="65" x2="60" y2="65" stroke="#444" stroke-width="2" marker-end="url(#m)"/>
+<text x="60" y="56" font-size="13" fill="#7a1d12">← 활성 (먼저 부식, 양극)</text>
+<text x="620" y="56" font-size="13" fill="#1f4f8a" text-anchor="end">귀함 (보호받음, 음극) →</text>
+<rect x="43.0" y="90" width="60.7" height="60" rx="5" fill="#7a1d12"/><text x="73.3" y="175" font-size="12" text-anchor="middle" transform="rotate(-30 73.3 175)">아연</text><rect x="109.7" y="90" width="60.7" height="60" rx="5" fill="#a33a1d"/><text x="140.0" y="175" font-size="12" text-anchor="middle" transform="rotate(-30 140.0 175)">알루미늄 합금</text><rect x="176.3" y="90" width="60.7" height="60" rx="5" fill="#c0392b"/><text x="206.7" y="175" font-size="12" text-anchor="middle" transform="rotate(-30 206.7 175)">탄소강·주철</text><rect x="243.0" y="90" width="60.7" height="60" rx="5" fill="#d0703a"/><text x="273.3" y="175" font-size="12" text-anchor="middle" transform="rotate(-30 273.3 175)">니레지스트 주철</text><rect x="309.7" y="90" width="60.7" height="60" rx="5" fill="#c8963a"/><text x="340.0" y="175" font-size="12" text-anchor="middle" transform="rotate(-30 340.0 175)">청동·NAB</text><rect x="376.3" y="90" width="60.7" height="60" rx="5" fill="#b0a040"/><text x="406.7" y="175" font-size="12" text-anchor="middle" transform="rotate(-30 406.7 175)">90/10 구리니켈</text><rect x="443.0" y="90" width="60.7" height="60" rx="5" fill="#6a9bc0"/><text x="473.3" y="175" font-size="12" text-anchor="middle" transform="rotate(-30 473.3 175)">316 SS (부동태)</text><rect x="509.7" y="90" width="60.7" height="60" rx="5" fill="#3f74b0"/><text x="540.0" y="175" font-size="12" text-anchor="middle" transform="rotate(-30 540.0 175)">슈퍼 듀플렉스</text><rect x="576.3" y="90" width="60.7" height="60" rx="5" fill="#1f4f8a"/><text x="606.7" y="175" font-size="12" text-anchor="middle" transform="rotate(-30 606.7 175)">티타늄</text>
+<rect x="40" y="235" width="600" height="50" rx="8" fill="#f5f8fc"/>
+<text x="340" y="256" font-size="12" text-anchor="middle">서로 멀리 떨어진 금속을 해수 속에서 붙이면 왼쪽 금속이 빨리 부식된다.</text>
+<text x="340" y="275" font-size="12" text-anchor="middle">316 SS는 틈새·정체 해수에서 부동태가 깨지면 훨씬 활성 쪽으로 이동한다.</text>
+</svg>
