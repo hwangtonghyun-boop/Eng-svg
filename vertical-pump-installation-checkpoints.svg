@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="-170 0 1020 520" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect x="-170" width="1020" height="520" fill="#fff"/>
+<rect x="-170" y="250" width="1020" height="270" fill="#d8ecf5"/>
+<rect x="290" y="20" width="100" height="90" rx="6" fill="#e8a33d" stroke="#555"/><text x="340" y="70" font-size="13" text-anchor="middle">모터</text>
+<rect x="300" y="110" width="80" height="8" fill="#555"/>
+<rect x="270" y="118" width="140" height="80" fill="#ccc" stroke="#555"/>
+<rect x="250" y="198" width="180" height="12" fill="#888"/>
+<rect x="326" y="160" width="28" height="22" fill="#fff" stroke="#555"/>
+<line x1="340" y1="100" x2="340" y2="470" stroke="#333" stroke-width="5"/>
+<rect x="320" y="210" width="40" height="230" fill="#bfc7cf" stroke="#555" opacity="0.8"/>
+<line x1="340" y1="100" x2="340" y2="470" stroke="#333" stroke-width="5"/>
+<path d="M305,440 L375,440 L388,490 L292,490 Z" fill="#c8963a" stroke="#555"/>
+<rect x="325" y="128" width="30" height="10" fill="#7a1d12"/>
+<line x1="300" y1="118" x2="150" y2="110" stroke="#c0392b" stroke-width="1.5"/><circle cx="300" cy="118" r="11" fill="#c0392b"/><text x="300" y="122" font-size="11" text-anchor="middle" fill="#fff">1</text><text x="144" y="114" font-size="12" text-anchor="end">모터 레지스터(맞춤면) 동심·밀착</text>
+<line x1="270" y1="160" x2="150" y2="170" stroke="#c0392b" stroke-width="1.5"/><circle cx="270" cy="160" r="11" fill="#c0392b"/><text x="270" y="164" font-size="11" text-anchor="middle" fill="#fff">2</text><text x="144" y="174" font-size="12" text-anchor="end">토출 헤드 상면 수평(수직도)</text>
+<line x1="250" y1="204" x2="150" y2="230" stroke="#c0392b" stroke-width="1.5"/><circle cx="250" cy="204" r="11" fill="#c0392b"/><text x="250" y="208" font-size="11" text-anchor="middle" fill="#fff">3</text><text x="144" y="234" font-size="12" text-anchor="end">솔 플레이트 수평·그라우트</text>
+<line x1="354" y1="171" x2="520" y2="165" stroke="#c0392b" stroke-width="1.5"/><circle cx="354" cy="171" r="11" fill="#c0392b"/><text x="354" y="175" font-size="11" text-anchor="middle" fill="#fff">4</text><text x="526" y="169" font-size="12" text-anchor="start">실 챔버 4방향 간격으로 축 중심 확인</text>
+<line x1="340" y1="133" x2="520" y2="120" stroke="#c0392b" stroke-width="1.5"/><circle cx="340" cy="133" r="11" fill="#c0392b"/><text x="340" y="137" font-size="11" text-anchor="middle" fill="#fff">5</text><text x="526" y="124" font-size="12" text-anchor="start">커플링 런아웃·면 흔들림</text>
+<line x1="360" y1="320" x2="520" y2="320" stroke="#c0392b" stroke-width="1.5"/><circle cx="360" cy="320" r="11" fill="#c0392b"/><text x="360" y="324" font-size="11" text-anchor="middle" fill="#fff">6</text><text x="526" y="324" font-size="12" text-anchor="start">칼럼 이음면 청결·밀착, 축 직진도</text>
+<line x1="388" y1="480" x2="520" y2="470" stroke="#c0392b" stroke-width="1.5"/><circle cx="388" cy="480" r="11" fill="#c0392b"/><text x="388" y="484" font-size="11" text-anchor="middle" fill="#fff">7</text><text x="526" y="474" font-size="12" text-anchor="start">임펠러 리프트(엔드 플레이)</text>
+</svg>
