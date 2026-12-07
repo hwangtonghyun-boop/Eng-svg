@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 680 440" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="680" height="440" fill="#fff"/>
+<defs><marker id="b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9z" fill="#1f5fa8"/></marker>
+<marker id="o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9z" fill="#a46a00"/></marker></defs>
+<text x="170" y="30" font-size="15" font-weight="bold" text-anchor="middle">개방형 라인 샤프트</text>
+<text x="510" y="30" font-size="15" font-weight="bold" text-anchor="middle">밀폐형 라인 샤프트</text>
+<rect x="130" y="70" width="80" height="260" fill="#bfc7cf" stroke="#555"/><line x1="170" y1="50" x2="170" y2="340" stroke="#333" stroke-width="6"/><rect x="140" y="110" width="60" height="16" fill="#7a5a2a"/><rect x="140" y="190" width="60" height="16" fill="#7a5a2a"/><rect x="140" y="270" width="60" height="16" fill="#7a5a2a"/><path d="M125,330 L215,330 L228,372 L112,372 Z" fill="#c8963a" stroke="#555"/><rect x="470" y="70" width="80" height="260" fill="#bfc7cf" stroke="#555"/><rect x="498" y="60" width="24" height="270" fill="#f3d9a4" stroke="#a46a00"/><line x1="510" y1="50" x2="510" y2="340" stroke="#333" stroke-width="6"/><rect x="494" y="110" width="32" height="16" fill="#7a5a2a"/><rect x="494" y="190" width="32" height="16" fill="#7a5a2a"/><rect x="494" y="270" width="32" height="16" fill="#7a5a2a"/><path d="M465,330 L555,330 L568,372 L452,372 Z" fill="#c8963a" stroke="#555"/>
+<line x1="245" y1="360" x2="245" y2="90" stroke="#1f5fa8" stroke-width="2.5" marker-end="url(#b)"/>
+<text x="255" y="200" font-size="12" fill="#1f5fa8">퍼 올리는 물이</text><text x="255" y="216" font-size="12" fill="#1f5fa8">베어링을 윤활</text>
+<line x1="510" y1="44" x2="510" y2="44"/>
+<line x1="590" y1="62" x2="527" y2="72" stroke="#a46a00" stroke-width="2.5" marker-end="url(#o)"/>
+<text x="595" y="66" font-size="12" fill="#a46a00">담수·오일 주입</text>
+<text x="580" y="200" font-size="12" fill="#a46a00">보호관 안에서</text><text x="580" y="216" font-size="12" fill="#a46a00">깨끗한 윤활</text>
+<text x="170" y="398" font-size="12" text-anchor="middle" fill="#555">구조 단순 · 모래·이물에 노출</text>
+<text x="170" y="414" font-size="12" text-anchor="middle" fill="#555">기동 직후 위쪽 베어링은 건조</text>
+<text x="510" y="398" font-size="12" text-anchor="middle" fill="#555">베어링이 이물로부터 보호됨</text>
+<text x="510" y="414" font-size="12" text-anchor="middle" fill="#555">주입 계통 관리가 필요</text>
+</svg>
