@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 680 360" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="680" height="360" fill="#fff"/>
+<defs><marker id="r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9z" fill="#c0392b"/></marker>
+<marker id="b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9z" fill="#1f5fa8"/></marker></defs>
+<text x="340" y="28" font-size="15" font-weight="bold" text-anchor="middle">웨어링 누설: 퍼 올린 물이 흡입구로 되돌아간다</text>
+<path d="M120,60 L560,60 L560,300 L120,300 Z" fill="#eef0f2" stroke="#555" stroke-width="2"/>
+<text x="540" y="80" font-size="12" text-anchor="end" fill="#555">케이싱</text>
+<path d="M200,110 L420,110 Q470,110 480,160 L480,250 L440,250 L440,170 Q430,150 400,150 L200,150 Z" fill="#9db8d8" stroke="#1f5fa8"/>
+<path d="M200,250 L440,250 L440,262 L200,262 Z" fill="#9db8d8" stroke="#1f5fa8"/>
+<text x="330" y="135" font-size="12" text-anchor="middle">앞 슈라우드</text>
+<text x="330" y="282" font-size="12" text-anchor="middle">뒤 슈라우드</text>
+<rect x="200" y="152" width="60" height="96" fill="#cfe3f3"/>
+<text x="230" y="205" font-size="11" text-anchor="middle">임펠러</text>
+<rect x="160" y="150" width="40" height="8" fill="#7a1d12"/><rect x="160" y="160" width="40" height="8" fill="#c8963a"/>
+<text x="150" y="150" font-size="12" text-anchor="end" fill="#7a1d12">웨어링 간극</text>
+<line x1="40" y1="200" x2="195" y2="200" stroke="#1f5fa8" stroke-width="4" marker-end="url(#b)"/>
+<text x="60" y="190" font-size="12" fill="#1f5fa8">흡입</text>
+<line x1="490" y1="200" x2="600" y2="200" stroke="#1f5fa8" stroke-width="4" marker-end="url(#b)"/>
+<text x="600" y="190" font-size="12" text-anchor="end" fill="#1f5fa8">토출(볼류트로)</text>
+<path d="M500,100 Q470,85 300,90 Q200,92 185,148" fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<text x="330" y="80" font-size="12" text-anchor="middle" fill="#c0392b">고압 측 → 웨어링 틈 → 흡입 측으로 되돌아가는 누설</text>
+<rect x="40" y="315" width="600" height="38" rx="6" fill="#f5f8fc"/>
+<text x="340" y="339" font-size="12" text-anchor="middle">누설량은 대략 간극에 비례하고 차압의 제곱근에 비례한다. 간극이 두 배가 되면 누설도 크게 는다.</text>
+</svg>
