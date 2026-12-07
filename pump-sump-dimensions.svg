@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 700 400" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect width="700" height="400" fill="#fff"/>
+<defs><marker id="b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9z" fill="#1f5fa8"/></marker></defs>
+<text x="200" y="28" font-size="14" font-weight="bold" text-anchor="middle">단면 (옆에서 본 모습)</text>
+<rect x="30" y="100" width="340" height="230" fill="#d8ecf5"/>
+<line x1="30" y1="100" x2="370" y2="100" stroke="#1f5fa8" stroke-width="2"/>
+<text x="40" y="94" font-size="11" fill="#1f5fa8">최저 수위</text>
+<line x1="30" y1="330" x2="380" y2="330" stroke="#555" stroke-width="4"/>
+<line x1="370" y1="40" x2="370" y2="330" stroke="#555" stroke-width="4"/>
+<text x="378" y="60" font-size="11" fill="#555">뒷벽</text>
+<rect x="282" y="40" width="26" height="200" fill="#bfc7cf" stroke="#555"/>
+<path d="M282,240 L308,240 L330,280 L260,280 Z" fill="#c8963a" stroke="#555"/>
+<text x="300" y="298" font-size="11" text-anchor="start">흡입 벨(D)</text>
+<line x1="230" y1="100" x2="230" y2="280" stroke="#c0392b" stroke-width="1.5"/><line x1="224" y1="100" x2="236" y2="100" stroke="#c0392b"/><line x1="224" y1="280" x2="236" y2="280" stroke="#c0392b"/><text x="222" y="194.0" font-size="12" fill="#c0392b" text-anchor="end">S: 최소 잠김 깊이</text>
+<line x1="250" y1="280" x2="250" y2="330" stroke="#7a1d12" stroke-width="1.5"/><line x1="244" y1="280" x2="256" y2="280" stroke="#7a1d12"/><line x1="244" y1="330" x2="256" y2="330" stroke="#7a1d12"/><text x="242" y="309.0" font-size="12" fill="#7a1d12" text-anchor="end">C: 바닥 간격 0.3~0.5D</text>
+<line x1="330" y1="260" x2="370" y2="260" stroke="#c0392b" stroke-width="1.5"/><line x1="330" y1="254" x2="330" y2="266" stroke="#c0392b"/><line x1="370" y1="254" x2="370" y2="266" stroke="#c0392b"/><text x="350.0" y="254" font-size="12" fill="#c0392b" text-anchor="middle">B</text>
+<line x1="50" y1="220" x2="180" y2="220" stroke="#1f5fa8" stroke-width="3" marker-end="url(#b)"/>
+<text x="55" y="210" font-size="11" fill="#1f5fa8">접근 유속 ≤ 약 0.5 m/s</text>
+<text x="490" y="28" font-size="14" font-weight="bold" text-anchor="middle">평면 (위에서 본 모습)</text>
+<rect x="400" y="60" width="270" height="270" fill="#d8ecf5"/>
+<line x1="400" y1="150" x2="610" y2="150" stroke="#555" stroke-width="4"/>
+<line x1="400" y1="240" x2="610" y2="240" stroke="#555" stroke-width="4"/>
+<line x1="670" y1="60" x2="670" y2="330" stroke="#555" stroke-width="4"/>
+<circle cx="635" cy="105" r="20" fill="#c8963a" stroke="#555"/><circle cx="635" cy="195" r="20" fill="#c8963a" stroke="#555"/><circle cx="635" cy="285" r="20" fill="#c8963a" stroke="#555"/>
+<line x1="410" y1="105" x2="580" y2="105" stroke="#1f5fa8" stroke-width="3" marker-end="url(#b)"/>
+<line x1="410" y1="195" x2="580" y2="195" stroke="#1f5fa8" stroke-width="3" marker-end="url(#b)"/>
+<line x1="410" y1="285" x2="580" y2="285" stroke="#1f5fa8" stroke-width="3" marker-end="url(#b)"/>
+<text x="505" y="170" font-size="11" text-anchor="middle" fill="#555">펌프별 칸막이벽</text>
+<text x="535" y="355" font-size="11" text-anchor="middle" fill="#555">B: 뒷벽 간격 · 흐름이 곧고 고르게 들어가도록</text>
+</svg>
